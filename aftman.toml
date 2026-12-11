@@ -1,0 +1,5 @@
+# Tool versions for this project. Run `aftman install` to get them.
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"
+selene = "Kampfkarren/selene@0.33.0"
+stylua = "JohnnyMorganz/StyLua@2.6.0"
